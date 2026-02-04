@@ -9,4 +9,4 @@ class User(BaseModel):
 
 @app.post("/user")
 def reg_user(user: User):
-    return{"name":user.name, "age": user.age}
+    return{"message": f"hi {user.name}, your {user.age} old"}
